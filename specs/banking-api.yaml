@@ -1,0 +1,35 @@
+openapi: 3.0.0
+info:
+  title: Core Banking Transfer API (POC)
+  version: 1.0.0
+paths:
+  /v1/transfers/initiate:
+    post:
+      summary: Initiate an IMPS/NEFT fund transfer
+      parameters:
+        - name: X-Idempotency-Key
+          in: header
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [beneficiaryId, amount, currency]
+              properties:
+                beneficiaryId:
+                  type: string
+                amount:
+                  type: number
+                currency:
+                  type: string
+                  example: INR
+                remarks:
+                  type: string
+      responses:
+        '200':
+          description: Transfer queued successfully

@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "banking-openapi": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@ivotoby/openapi-mcp-server",
+        "--openapi-spec",
+        "${workspaceFolder}/specs/banking-api.yaml",
+        "--api-base-url",
+        "https://api.example.com"
+      ]
+    }
+  }
+}
