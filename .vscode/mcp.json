@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "banking-rag": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "${workspaceFolder}/docs"]
+    }
+  }
+}
