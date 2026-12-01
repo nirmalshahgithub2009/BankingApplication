@@ -31,7 +31,7 @@ const PaymentsScreen: React.FC<PaymentsScreenProps> = ({ navigation }) => {
   ];
 
   const handleNewPayment = () => {
-    navigation.navigate('PaymentForm');
+    navigation.navigate('FundTransfer');
   };
 
   const renderPayment = ({ item }: { item: (typeof mockPayments)[0] }) => (

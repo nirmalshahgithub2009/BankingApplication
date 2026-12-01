@@ -85,6 +85,7 @@ export const APP_ROUTES = {
   ACCOUNT_DETAILS: 'AccountDetails',
   TRANSACTION_DETAILS: 'TransactionDetails',
   PAYMENT_FORM: 'PaymentForm',
+  FUND_TRANSFER: 'FundTransfer',
 } as const;
 
 export const AUTH_ROUTES = {

@@ -26,6 +26,7 @@ export type AppStackParamList = {
   AccountDetails: { accountId: string };
   TransactionDetails: { transactionId: string };
   PaymentForm: undefined;
+  FundTransfer: undefined;
 };
 
 // Root Stack Params

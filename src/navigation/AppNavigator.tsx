@@ -21,6 +21,7 @@ import ProfileScreen from '@features/settings/screens/ProfileScreen';
 import AccountDetailsScreen from '@features/accounts/screens/AccountDetailsScreen';
 import TransactionDetailsScreen from '@features/transactions/screens/TransactionDetailsScreen';
 import PaymentFormScreen from '@features/transactions/screens/PaymentFormScreen';
+import FundTransferScreen from '@features/transfers/screens/FundTransferScreen';
 
 const AppStack = createNativeStackNavigator<AppStackParamList>();
 const TabStack = createBottomTabNavigator<AppTabsParamList>();
@@ -111,6 +112,14 @@ const PaymentsTabStack: React.FC = () => {
         component={PaymentFormScreen}
         options={{
           title: 'New Payment',
+          headerShown: true,
+        }}
+      />
+      <AppStack.Screen
+        name={APP_ROUTES.FUND_TRANSFER}
+        component={FundTransferScreen}
+        options={{
+          title: 'Fund Transfer',
           headerShown: true,
         }}
       />
